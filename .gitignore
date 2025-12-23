@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.ilk
+*.exe
+*.obj
+*.pdb
+x64/
+Debug/
+Release/
+.vscode/
+*.user
+*.zip
